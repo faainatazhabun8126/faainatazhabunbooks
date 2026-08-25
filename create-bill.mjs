@@ -1,0 +1,19 @@
+const TOYYIBPAY_CREATE_BILL_URL = "https://toyyibpay.com/index.php/api/createBill";
+const PRODUCTS = Object.freeze({ mut:{priceCents:4900}, syouk:{priceCents:3500}, fitnah:{priceCents:3000} });
+const json=(data,status=200)=>Response.json(data,{status,headers:{"Cache-Control":"no-store"}});
+const cleanText=(value,max=120)=>String(value??"").replace(/[\u0000-\u001F\u007F]/g," ").trim().slice(0,max);
+const cleanQty=value=>{const n=Math.floor(Number(value));return Number.isFinite(n)?Math.max(0,Math.min(20,n)):0};
+function makeOrderId(){const d=new Date();const date=String(d.getUTCFullYear()).slice(-2)+String(d.getUTCMonth()+1).padStart(2,"0")+String(d.getUTCDate()).padStart(2,"0");const rand=crypto.randomUUID().replace(/-/g,"").slice(0,6).toUpperCase();return `FAT${date}${rand}`;}
+export default async(req)=>{
+ if(req.method!=="POST")return json({error:"Method not allowed"},405);
+ const secretKey=process.env.TOYYIBPAY_SECRET_KEY,categoryCode=process.env.TOYYIBPAY_CATEGORY_CODE;
+ if(!secretKey||!categoryCode){console.error("Missing ToyyibPay environment variables");return json({error:"Konfigurasi pembayaran belum lengkap. Sila hubungi pentadbir."},500)}
+ let payload;try{payload=await req.json()}catch{return json({error:"Permintaan tidak sah."},400)}
+ const q={mut:cleanQty(payload?.quantities?.mut),syouk:cleanQty(payload?.quantities?.syouk),fitnah:cleanQty(payload?.quantities?.fitnah)};const itemCount=q.mut+q.syouk+q.fitnah;if(itemCount<1)return json({error:"Sila pilih sekurang-kurangnya satu buku."},400);
+ const totalCents=q.mut*PRODUCTS.mut.priceCents+q.syouk*PRODUCTS.syouk.priceCents+q.fitnah*PRODUCTS.fitnah.priceCents;if(totalCents<100||totalCents>500000)return json({error:"Jumlah pesanan tidak sah."},400);
+ const customer={name:cleanText(payload?.customer?.name,100),phone:cleanText(payload?.customer?.phone,30),email:cleanText(payload?.customer?.email,120)};if(!customer.name||!customer.phone||!/^\S+@\S+\.\S+$/.test(customer.email))return json({error:"Sila lengkapkan nama, telefon dan email dengan betul."},400);
+ const orderId=makeOrderId(),origin=new URL(req.url).origin,form=new URLSearchParams();form.set("userSecretKey",secretKey);form.set("categoryCode",categoryCode);form.set("billName",`Fa Aina ${orderId}`);form.set("billDescription",`Books order ${orderId}`);form.set("billPriceSetting","1");form.set("billPayorInfo","1");form.set("billAmount",String(totalCents));form.set("billReturnUrl",`${origin}/payment-result.html`);form.set("billCallbackUrl",`${origin}/.netlify/functions/toyyibpay-callback`);form.set("billExternalReferenceNo",orderId);form.set("billTo",customer.name);form.set("billEmail",customer.email);form.set("billPhone",customer.phone);form.set("billPaymentChannel","0");form.set("billContentEmail",`Terima kasih. No pesanan anda ${orderId}.`);form.set("billExpiryDays","3");
+ let tp;try{tp=await fetch(TOYYIBPAY_CREATE_BILL_URL,{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:form.toString()})}catch(err){console.error("ToyyibPay network error",err);return json({error:"Sambungan ke ToyyibPay gagal. Sila cuba lagi."},502)}
+ const raw=await tp.text();if(!tp.ok){console.error("ToyyibPay HTTP error",tp.status,raw);return json({error:"ToyyibPay tidak dapat menyediakan bil. Sila cuba lagi."},502)}let parsed;try{parsed=JSON.parse(raw)}catch{console.error("Unexpected ToyyibPay response",raw);return json({error:"Respons ToyyibPay tidak dapat dibaca."},502)}const billCode=Array.isArray(parsed)?parsed?.[0]?.BillCode:parsed?.BillCode;if(!billCode){console.error("Missing BillCode",parsed);return json({error:"ToyyibPay tidak mengembalikan kod bil. Semak Category Code dan Secret Key."},502)}
+ return json({ok:true,orderId,billCode,total:(totalCents/100).toFixed(2),paymentUrl:`https://toyyibpay.com/${encodeURIComponent(billCode)}`});
+};

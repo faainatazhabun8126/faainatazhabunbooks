@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="Mendakap Usia Tua oleh Hisham bin Ahmad — terbitan Fa Aina Tazhabun Publication. Persediaan usia tua, kesihatan, keluarga, ibadah dan perjalanan pulang kepada Allah." />
+  <meta name="theme-color" content="#160f0a" />
+  <title>Mendakap Usia Tua — Fa Aina Tazhabun Publication</title>
+  <style>
+    :root{
+      --bg:#120d09;
+      --bg2:#21160d;
+      --panel:#2b1c10;
+      --cream:#fff8eb;
+      --cream2:#f5ead6;
+      --ink:#23180f;
+      --muted:#cbbda8;
+      --gold:#e7b956;
+      --gold2:#ffda78;
+      --amber:#b96b25;
+      --green:#16784b;
+      --green2:#1e9d64;
+      --line:rgba(231,185,86,.25);
+      --shadow:0 22px 60px rgba(0,0,0,.30);
+      --radius:24px;
+      --phone:480px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      background:radial-gradient(circle at 50% 0,#4a2e17 0,#1c130d 32%,#0c0907 72%);
+      color:var(--cream);
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+      line-height:1.55;
+      -webkit-font-smoothing:antialiased;
+    }
+    a{color:inherit}
+    img{max-width:100%;display:block}
+    .site{
+      width:min(100%,var(--phone));
+      margin:0 auto;
+      min-height:100vh;
+      background:var(--bg);
+      box-shadow:0 0 80px rgba(0,0,0,.48);
+      overflow:hidden;
+      position:relative;
+    }
+    .pad{padding:30px 22px}
+    .section{position:relative}
+    .section.light{background:var(--cream);color:var(--ink)}
+    .section.soft{background:var(--cream2);color:var(--ink)}
+    .section.dark{background:linear-gradient(180deg,#160f0a,#21150d)}
+    .section.goldwash{background:linear-gradient(145deg,#3a240f,#120d09 62%)}
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:8px;
+      padding:7px 11px;border-radius:999px;
+      font-size:.71rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;
+      background:rgba(231,185,86,.12);border:1px solid rgba(231,185,86,.28);color:var(--gold2)
+    }
+    .light .eyebrow,.soft .eyebrow{background:#fff3d8;color:#7d4f15;border-color:#ead19a}
+    h1,h2,h3,p{margin-top:0}
+    h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.2rem,10vw,3.35rem);line-height:.98;letter-spacing:-.04em;margin-bottom:16px}
+    h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.75rem,7.7vw,2.45rem);line-height:1.07;letter-spacing:-.025em;margin-bottom:14px}
+    h3{font-size:1.05rem;line-height:1.25;margin-bottom:8px}
+    p{font-size:.98rem}
+    .lead{font-size:1.07rem;line-height:1.62}
+    .gold{color:var(--gold2)}
+    .ink{color:var(--ink)}
+    .muted{color:var(--muted)}
+    .center{text-align:center}
+    .brand{
+      display:flex;align-items:center;justify-content:center;gap:11px;
+      padding:17px 18px;background:#070707;border-bottom:1px solid rgba(255,255,255,.06)
+    }
+    .brand img{width:48px;height:48px;object-fit:contain}
+    .brand strong{display:block;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:#f6d27a}
+    .brand span{display:block;color:#a99a85;font-size:.7rem;margin-top:2px}
+
+    /* HERO */
+    .hero{
+      min-height:calc(100svh - 82px);
+      background:
+        linear-gradient(180deg,rgba(13,8,5,.18),rgba(13,8,5,.96)),
+        radial-gradient(circle at 50% 26%,rgba(232,158,60,.33),transparent 45%),
+        linear-gradient(160deg,#47250e,#120d09 62%);
+      display:flex;flex-direction:column;justify-content:center;
+      padding:28px 22px 36px;
+    }
+    .hero .hook{font-size:1.03rem;font-weight:800;color:#f8e6c4;margin:0 0 15px}
+    .hero .question{font-size:1.12rem;line-height:1.58;color:#f3e8d5;margin-bottom:22px}
+    .hero .question b{color:#ffdf8a}
+    .product-stage{position:relative;padding:10px 18px 8px;margin:8px 0 24px}
+    .product-stage::before{content:"";position:absolute;left:9%;right:9%;bottom:6px;height:42%;background:radial-gradient(ellipse,rgba(231,185,86,.34),transparent 66%);filter:blur(16px)}
+    .product-stage::after{content:"";position:absolute;inset:0 10px 0;border-radius:24px;background:linear-gradient(180deg,rgba(255,248,235,.06),rgba(231,185,86,.04));border:1px solid rgba(231,185,86,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 12px 30px rgba(0,0,0,.22)}
+    .main-book{position:relative;z-index:2;border-radius:18px;border:0;background:transparent;box-shadow:0 28px 64px rgba(0,0,0,.48);transform:none}
+    .campaign{display:flex;justify-content:center;margin-bottom:12px}
+    .campaign .eyebrow{background:#8f1f19;border-color:#c65347;color:white}
+    .offer-mini{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:18px 0 14px}
+    .offer-mini .box{padding:11px;border:1px solid var(--line);background:rgba(255,255,255,.045);border-radius:15px;text-align:center}
+    .offer-mini small{display:block;color:#bdad96;font-size:.66rem;text-transform:uppercase;letter-spacing:.05em}
+    .offer-mini strong{display:block;color:#fff3d6;font-size:.96rem;margin-top:3px}
+    .price-row{display:flex;align-items:end;justify-content:center;gap:12px;margin:8px 0 18px}
+    .old-price{color:#a99a85;text-decoration:line-through;font-weight:700}
+    .new-price{font-size:2.65rem;line-height:1;color:#ffdf78;font-weight:950;letter-spacing:-.05em}
+    .cta-stack{display:grid;gap:9px}
+    .btn{
+      display:flex;align-items:center;justify-content:center;gap:9px;text-align:center;text-decoration:none;
+      border-radius:15px;padding:15px 18px;font-weight:900;line-height:1.15;border:1px solid transparent;
+      box-shadow:0 10px 24px rgba(0,0,0,.18);transition:.2s transform,.2s filter;
+    }
+    .btn:active{transform:translateY(1px)}
+    .btn-buy{background:linear-gradient(180deg,#f2cb67,#dba53b);color:#2b1a08;border-color:#ffdf88}
+    .btn-wa{background:linear-gradient(180deg,var(--green2),var(--green));color:white;border-color:#58be86}
+    .micro{font-size:.72rem;color:#b9a992;text-align:center;margin:9px 0 0}
+
+    /* narrative */
+    .pain-list{display:grid;gap:10px;margin:20px 0 0}
+    .pain{padding:14px 15px;border-radius:16px;background:white;border:1px solid #eadfcd;box-shadow:0 8px 20px rgba(66,41,20,.05);font-weight:720}
+    .quote-card{padding:22px 18px;border-radius:20px;background:linear-gradient(150deg,#2b1b0e,#130d08);border:1px solid rgba(231,185,86,.28);box-shadow:var(--shadow)}
+    .quote-card blockquote{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:1.38rem;line-height:1.35;color:#ffe8aa}
+    .quote-card p{margin:12px 0 0;color:#ccbea7;font-size:.84rem}
+    .who-grid{display:grid;gap:9px;margin-top:18px}
+    .who{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;padding:13px 0;border-bottom:1px solid #e5d8c4}
+    .who:last-child{border-bottom:0}
+    .tick{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#2d7b54;color:white;font-weight:900}
+
+    /* topics */
+    .topics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+    .topic{min-height:115px;padding:14px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid rgba(231,185,86,.18)}
+    .topic b{color:#ffe092;display:block;line-height:1.2;margin-bottom:5px}
+    .topic span{font-size:.79rem;color:#cabda9;line-height:1.35;display:block}
+
+    /* author */
+    .author-card{margin-top:20px;border:1px solid #e2d3bd;background:white;border-radius:22px;overflow:hidden;box-shadow:0 16px 40px rgba(64,40,20,.10)}
+    .author-card img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 30%}
+    .author-copy{padding:18px}
+    .bio-points{margin:12px 0 0;padding-left:19px}
+    .bio-points li{margin:7px 0}
+
+    /* gallery */
+    .gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
+    .gallery figure{margin:0;border-radius:14px;overflow:hidden;background:#1b120b;position:relative}
+    .gallery figure:nth-child(3n){grid-column:1/-1}
+    .gallery img{width:100%;height:210px;object-fit:cover}
+    .gallery figure:nth-child(3n) img{height:230px}
+    .gallery-note{font-size:.7rem;color:#9e8f7c;margin:12px 2px 0}
+
+    /* offer */
+    .bundle{display:grid;grid-template-columns:1fr .82fr;gap:14px;align-items:center;margin:19px 0 14px}
+    .bundle img{border-radius:13px;box-shadow:0 16px 34px rgba(0,0,0,.28)}
+    .bundle .gift{transform:none;width:88%;margin-left:auto;align-self:center}
+    .bundle-single{display:block;max-width:68%;margin:20px auto 18px}
+    .bundle-single img{width:100%;margin:0 auto}
+    .offer-card{border-radius:22px;padding:20px 17px;background:#fffaf0;color:#21160d;border:2px solid #e3b456;box-shadow:var(--shadow)}
+    .offer-card .new-price{color:#8a4f12}
+    .offer-list{list-style:none;padding:0;margin:14px 0}
+    .offer-list li{padding:9px 0;border-bottom:1px dashed #decba8;font-weight:750}
+    .offer-list li:last-child{border-bottom:0}
+
+    /* other books */
+    .book-card{background:white;color:#21160d;border-radius:22px;overflow:hidden;margin-top:18px;box-shadow:0 18px 48px rgba(0,0,0,.16);border:1px solid #eadbc5}
+    .book-card .visual{padding:16px 16px 0;background:linear-gradient(150deg,#fff9ef,#ecdecb)}
+    .book-card .visual img{border-radius:14px;width:100%;box-shadow:0 18px 40px rgba(70,42,18,.17)}
+    .book-card .copy{padding:19px}
+    .two-line{font-weight:700;color:#594735;line-height:1.45;margin-bottom:13px}
+    .book-meta{font-size:.72rem;color:#8b755e;margin:-2px 0 12px}
+    .point-list{list-style:none;padding:0;margin:0}
+    .point-list li{position:relative;padding:8px 0 8px 27px;border-bottom:1px solid #eee3d4;font-size:.9rem}
+    .point-list li:last-child{border-bottom:0}
+    .point-list li::before{content:"✓";position:absolute;left:0;top:8px;color:#8a5a19;font-weight:950}
+    .other-cta{margin-top:19px;padding:15px;border-radius:18px;background:#23170d;border:1px solid rgba(231,185,86,.28);text-align:center}
+    .other-cta p{font-size:.84rem;color:#d5c7b1;margin:0 0 11px}
+
+
+    /* checkout */
+    #checkout{scroll-margin-top:18px}
+    .checkout-card{margin-top:18px;border-radius:22px;padding:18px;background:#fffaf0;color:#21160d;border:2px solid #e3b456;box-shadow:var(--shadow)}
+    .checkout-products{display:grid;gap:12px;margin:17px 0}
+    .checkout-product{display:grid;grid-template-columns:62px 1fr auto;gap:11px;align-items:center;padding:11px;border:1px solid #ead9ba;border-radius:16px;background:white}
+    .checkout-product img{width:62px;height:74px;object-fit:cover;border-radius:9px;box-shadow:0 8px 18px rgba(54,34,17,.12)}
+    .checkout-product h3{font-size:.9rem;margin:0 0 4px;line-height:1.25}
+    .checkout-product .unit-price{font-size:.78rem;font-weight:850;color:#8a5718}
+    .qty{display:grid;grid-template-columns:34px 40px 34px;align-items:center;border:1px solid #dfc99d;border-radius:12px;overflow:hidden;background:#fffaf0}
+    .qty button{height:36px;border:0;background:#f3dfb7;color:#3a250e;font-weight:950;font-size:1.2rem;cursor:pointer}
+    .qty input{width:40px;height:36px;border:0;text-align:center;background:white;font-weight:900;color:#24170c;-moz-appearance:textfield}
+    .qty input::-webkit-outer-spin-button,.qty input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+    .checkout-total{display:flex;justify-content:space-between;align-items:end;gap:14px;padding:15px 0;border-top:1px dashed #d7bf91;border-bottom:1px dashed #d7bf91;margin:15px 0}
+    .checkout-total small{display:block;color:#806b52;font-size:.74rem}
+    .checkout-total strong{font-size:2rem;line-height:1;color:#8a4f12;letter-spacing:-.04em}
+    .shipping-free{padding:11px 13px;border-radius:13px;background:#edf8f1;border:1px solid #bbdec8;color:#24583b;font-weight:850;font-size:.84rem;margin-bottom:15px;text-align:center}
+    .gift-note{padding:11px 13px;border-radius:13px;background:#fff0c7;border:1px solid #e7cf92;color:#6a4915;font-size:.8rem;margin-bottom:15px}
+    .form-grid{display:grid;gap:11px}
+    .field label{display:block;font-size:.75rem;font-weight:900;color:#59452f;margin:0 0 5px}
+    .field input,.field textarea,.field select{width:100%;border:1px solid #d8c5a4;border-radius:12px;padding:12px 13px;background:white;color:#23180f;font:inherit;outline:none}
+    .field textarea{min-height:92px;resize:vertical}
+    .field input:focus,.field textarea:focus,.field select:focus{border-color:#b77a22;box-shadow:0 0 0 3px rgba(183,122,34,.12)}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .checkout-submit{width:100%;border:0;cursor:pointer;margin-top:15px;font-size:1rem}
+    .checkout-submit[disabled]{opacity:.65;cursor:wait}
+    .checkout-message{display:none;margin:12px 0 0;padding:10px 12px;border-radius:12px;font-size:.82rem}
+    .checkout-message.error{display:block;background:#fdecec;border:1px solid #efb8b8;color:#8b2424}
+    .checkout-message.info{display:block;background:#eef6ff;border:1px solid #bdd9f2;color:#234d70}
+    .secure-note{font-size:.72rem;color:#806b52;text-align:center;margin:10px 0 0}
+    @media(max-width:390px){.checkout-product{grid-template-columns:52px 1fr}.checkout-product img{width:52px;height:64px}.qty{grid-column:2;justify-self:start}.form-row{grid-template-columns:1fr}}
+
+    /* FAQ */
+    details{background:white;border:1px solid #e9dcc9;border-radius:14px;margin:9px 0;overflow:hidden}
+    summary{cursor:pointer;padding:15px 16px;font-weight:850;list-style:none}
+    summary::-webkit-details-marker{display:none}
+    details p{padding:0 16px 16px;margin:0;color:#5e4d3a;font-size:.9rem}
+
+    .footer{text-align:center;padding:32px 22px 105px;background:#080604;color:#a89780}
+    .footer img{width:70px;margin:0 auto 12px}
+    .footer strong{color:#f3cf78}
+    .footer p{font-size:.73rem;margin:7px 0}
+
+    /* sticky CTA */
+    .sticky{
+      position:fixed;z-index:50;left:50%;bottom:0;transform:translateX(-50%);
+      width:min(100%,var(--phone));padding:9px max(12px,env(safe-area-inset-left)) calc(9px + env(safe-area-inset-bottom));
+      background:rgba(16,10,6,.94);backdrop-filter:blur(12px);border-top:1px solid rgba(255,255,255,.08);
+      display:grid;grid-template-columns:1.25fr .75fr;gap:8px;
+    }
+    .sticky .btn{padding:12px 10px;border-radius:13px;font-size:.84rem}
+    .divider{height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent);margin:22px 0}
+    .kicker{font-weight:900;color:#815318;text-transform:uppercase;letter-spacing:.06em;font-size:.73rem}
+    .note-box{padding:14px;border-radius:15px;background:#fff4dc;border:1px solid #e7d2a7;color:#5e421b;font-size:.82rem}
+
+
+    .toc-pages{display:grid;gap:14px;margin-top:20px}
+    .toc-page{display:block;background:#fff;border-radius:16px;padding:8px;border:1px solid #e4d5c1;box-shadow:0 12px 30px rgba(68,42,20,.10)}
+    .toc-page img{width:100%;height:auto;border-radius:10px;background:#fff}
+    .toc-caption{font-size:.78rem;color:#765f42;text-align:center;margin:8px 2px 2px}
+
+    @media (min-width:700px){
+      body::before{content:"Mendakap Usia Tua";position:fixed;left:4vw;top:50%;transform:rotate(-90deg) translateX(-50%);transform-origin:left top;color:rgba(255,255,255,.045);font:700 5rem Georgia,serif;pointer-events:none}
+    }
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+  </style>
+</head>
+<body>
+<div class="site">
+  <header class="brand">
+    <img src="assets/logo.png" alt="Logo Fa Aina Tazhabun" />
+    <div>
+      <strong>Fa Aina Tazhabun Publication</strong>
+      <span>“Maka ke manakah kamu hendak pergi?” — At-Takwir 81:26</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="campaign" style="margin-bottom:16px"><span class="eyebrow" data-campaign-label>PROMOSI MERDEKA</span></div>
+      <p class="center" style="font-size:.94rem;color:#f7ead0;margin:0 0 16px"><b>Buku MENDAKAP USIA TUA.</b>  Baru terbit, baru dicetak dengan jumlah terhad. Tidak dijual secara terbuka di kedai-kedai buku.</p>
+                  <h1 class="center" style="margin:12px 0 22px;font-size:clamp(1.78rem,7.6vw,2.4rem);line-height:1.16;letter-spacing:-.015em;text-transform:uppercase">USIA TUA – FASA AKHIR HIDUP YANG MENCABAR!<br><span class="gold" style="display:block;margin-top:8px">FASA UJIAN:- JIWA - MINDA - FIZIKAL</span></h1>
+      <p class="question center" style="margin:22px auto 10px;max-width:92%">Persoalannya bukan sekadar<br><b>“Adakah aku akan menjadi tua?”</b><br>tetapi… <b>“Adakah aku sudah atau akan bersedia?”</b></p>
+
+      <div class="product-stage">
+        <img class="main-book" src="assets/hero_book_mockup.png" alt="Buku Mendakap Usia Tua oleh Hisham bin Ahmad" />
+      </div>
+
+      <p class="center lead"><b>Mendakap Usia Tua</b><br><span class="muted">Fasa Indah atau Duka Lara?</span></p>
+      <div class="price-row"><span class="old-price" data-old-price>RM59.90</span><span class="new-price" data-promo-price>RM49.00</span></div>
+
+      <div class="offer-mini">
+        <div class="box"><small>Hadiah</small><strong>Jom Cegah Zina! PERCUMA</strong></div>
+        <div class="box"><small>Pos</small><strong>PERCUMA Semenanjung<br>&amp; Sabah / Sarawak</strong></div>
+      </div>
+      <div class="offer-mini">
+        <div class="box"><strong>Jumlah m/s: 525</strong><strong>67 bab</strong></div>
+        <div class="box"><small>Stok Promosi</small><strong data-stock>100 naskhah</strong></div>
+      </div>
+
+      <p class="center" style="margin:18px 4px 14px;color:#f7e7c7;font-size:.9rem;line-height:1.55">Suatu karya daripada hati:- sarat isi-ilmu setiap mukasurat, persembahan bahasa beremosi menyentuh hati, dikemukakan banyak dalil sahih kerana ketepatan amalan tiada kompromi di peringkat usia ini.</p>
+      <div class="cta-stack">
+        <a class="btn btn-buy" href="#checkout">✨ DAPATKAN SEKARANG!</a>
+        <a class="btn btn-wa" href="https://wa.me/601110102817" target="_blank" rel="noopener">💬 PERTANYAAN — WHATSAPP</a>
+      </div>
+      <p class="micro">Pembelian dibuat melalui pautan pesanan rasmi • WhatsApp untuk pertanyaan</p>
+    </section>
+
+    <!-- PAIN / IDENTIFICATION -->
+    <section class="section light pad">
+      <span class="eyebrow">Bukan tentang umur semata-mata</span>
+      <h2 style="margin-top:12px">Yang menakutkan bukan menjadi tua. <span style="color:#955918">Yang menakutkan ialah tidak bersedia.</span></h2>
+      <p class="lead"><b>Usia Tua: Fasa Indah … Atau Dukalara?</b><br><br>Usia tua adalah fasa ujian jiwa. Sama ada kita akan mendakapnya dengan tenang dan sedia atau dengan keliru dan tidak sedia, ia banyak bergantung kepada keputusan-keputusan dan tindakan-tindakan kita pada masa ini. Sekarang...</p>
+      <div class="pain-list">
+        <div class="pain">⏳ Masa berbaki terasa semakin cepat berlalu.</div>
+        <div class="pain">🧠 Tubuh dan fikiran tidak lagi seperti dahulu.</div>
+        <div class="pain">🤲 Ibadah, taubat dan amal masih banyak mahu diperbaiki.</div>
+        <div class="pain">❤️ Hubungan keluarga, maaf dan tanggungjawab belum semuanya selesai.</div>
+        <div class="pain">🌙 Kita mahu tenang menghadapi usia tua — bukan sekadar menunggu.</div>
+      </div>
+    </section>
+
+    <section class="section dark pad">
+      <div class="quote-card">
+        <blockquote>“Usia tua bukan masalah. Yang menjadi masalah adalah: kita tidak bersedia.”</blockquote>
+        <p>Inti renungan yang membuka perjalanan <i>Mendakap Usia Tua</i>.</p>
+      </div>
+    </section>
+
+    <!-- WHO -->
+    <section class="section soft pad">
+      <span class="eyebrow">Untuk siapa?</span>
+      <h2 style="margin-top:12px">Buku ini bukan hanya untuk orang yang sudah tua.</h2>
+      <p class="lead">Ia juga untuk kita yang mahu <b>membuat persediaan sebelum terlambat</b> — dan untuk anak-anak yang mahu menghadiahkan sesuatu yang benar-benar bermakna kepada ibu ayah.</p>
+      <div class="note-box" style="margin:16px 0 8px">Aku Muda Lagi! Perlukah Aku Buku Ini? : Hadiahkan untuk ibubapa mu, abang-kakak mu.</div>
+      <div class="note-box" style="margin:10px 0 0">Aku Dah Tua, Dah Banyak Pengalaman Hidup, Perlukah Buku Ini? Hadiahkan untuk anak-anakmu, adik-adikmu.</div>
+      <div class="who-grid">
+        <div class="who"><div class="tick">✓</div><div><b>Anda berusia 40, 50, 60 tahun atau lebih</b><br><span>dan mula memikirkan baki perjalanan hidup dengan lebih serius.</span></div></div>
+        <div class="who"><div class="tick">✓</div><div><b>Anda mahu menjadi tua dengan lebih tenang</b><br><span>— bukan pasif, tetapi terus memperbaiki diri dan amal.</span></div></div>
+        <div class="who"><div class="tick">✓</div><div><b>Anda mahu menjaga tubuh, otak dan emosi</b><br><span>agar terus mampu beribadah dan memberi manfaat.</span></div></div>
+        <div class="who"><div class="tick">✓</div><div><b>Anda mahu hubungan dengan Allah semakin kuat</b><br><span>ketika dunia semakin perlahan-lahan dilepaskan.</span></div></div>
+        <div class="who"><div class="tick">✓</div><div><b>Anda mencari hadiah untuk ibu atau ayah</b><br><span>yang boleh menjadi teman muhasabah, motivasi dan persediaan.</span></div></div>
+      </div>
+    </section>
+
+    <!-- CONTENT -->
+    <section class="section goldwash pad">
+      <span class="eyebrow">Apa yang akan dibicarakan?</span>
+      <h2 style="margin-top:12px">Lebih daripada cerita tentang “tua”. Ini bicara tentang <span class="gold">cara kita mahu pulang.</span></h2>
+      <p class="lead muted">Antara tema kuat yang dibawa dalam lebih 500 halaman perjalanan buku ini:</p>
+      <div class="topics">
+        <div class="topic"><b>Rahsia Umur 60</b><span>Apabila alasan semakin tertutup dan masa untuk berubah semakin bernilai.</span></div>
+        <div class="topic"><b>Semakin Singkat & Laju</b><span>Mengapa masa terasa memecut dan bagaimana mengisi baki usia dengan makna.</span></div>
+        <div class="topic"><b>Belum Terlewat, Masih Sempat</b><span>Selagi nafas masih ada, pintu untuk kembali dan memperbaiki diri masih terbuka.</span></div>
+        <div class="topic"><b>Jenis Tua Yang Kita Pilih</b><span>Semakin lemah tubuh, sepatutnya semakin kuat jiwa dan tujuan.</span></div>
+        <div class="topic"><b>Selepas Umur 50</b><span>Menyusun semula kehidupan, prioriti, tabiat dan arah yang benar-benar penting.</span></div>
+        <div class="topic"><b>Otak & Tubuh</b><span>Menjaga amanah fizikal dan fikiran supaya kekal mampu sujud, berfikir dan berdikari.</span></div>
+        <div class="topic"><b>Solat Perlu “Repair”?</b><span>Sudah puluhan tahun solat — tetapi adakah ia semakin kemas, tenang dan hidup?</span></div>
+        <div class="topic"><b>Maaf Sebelum Pulang</b><span>Membersihkan dendam, hutang hati dan hubungan sesama manusia sebelum terlambat.</span></div>
+        <div class="topic"><b>Masa Depan & Syurga</b><span>Usia tua bukan hilang masa depan; bagi mukmin, masa depan sebenar baru bermula.</span></div>
+        <div class="topic"><b>Dan Banyak Lagi…</b><span>Keluarga, kesihatan, tidur, dakwah, hidayah, amal, kematian dan persediaan akhirat.</span></div>
+      </div>
+    </section>
+
+    <!-- TABLE OF CONTENTS / PREVIEW -->
+    <section class="section light pad">
+      <span class="eyebrow">Lihat sendiri kandungannya</span>
+      <h2 style="margin-top:12px">Selak dahulu — lihat sendiri skop dan isi buku ini.</h2>
+      <p class="lead">Antara halaman pengenalan dan senarai isi kandungan <i>Mendakap Usia Tua</i>. Tekan mana-mana gambar untuk melihatnya dengan lebih jelas.</p>
+      <div class="toc-pages">
+        <a class="toc-page" href="assets/intro1.webp" target="_blank" rel="noopener"><img src="assets/intro1.webp" alt="Halaman pengenalan Mendakap Usia Tua" loading="lazy"><div class="toc-caption">Halaman pengenalan</div></a>
+        <a class="toc-page" href="assets/intro2.webp" target="_blank" rel="noopener"><img src="assets/intro2.webp" alt="Halaman pengenalan untuk pembaca Mendakap Usia Tua" loading="lazy"><div class="toc-caption">Mungkin… buku ini untuk anda</div></a>
+        <a class="toc-page" href="assets/intro3.webp" target="_blank" rel="noopener"><img src="assets/intro3.webp" alt="Halaman pengenalan tentang persediaan usia tua" loading="lazy"><div class="toc-caption">Persediaan awal dan hadiah untuk ibu bapa</div></a>
+        <a class="toc-page" href="assets/toc1.webp" target="_blank" rel="noopener"><img src="assets/toc1.webp" alt="Senarai isi kandungan Mendakap Usia Tua bahagian 1" loading="lazy"><div class="toc-caption">Senarai isi kandungan — bahagian 1</div></a>
+        <a class="toc-page" href="assets/toc2.webp" target="_blank" rel="noopener"><img src="assets/toc2.webp" alt="Senarai isi kandungan Mendakap Usia Tua bahagian 2" loading="lazy"><div class="toc-caption">Senarai isi kandungan — bahagian 2</div></a>
+        <a class="toc-page" href="assets/toc3.webp" target="_blank" rel="noopener"><img src="assets/toc3.webp" alt="Senarai isi kandungan Mendakap Usia Tua bahagian 3" loading="lazy"><div class="toc-caption">Senarai isi kandungan — bahagian 3</div></a>
+      </div>
+    </section>
+
+    <!-- TRANSFORMATION -->
+    <section class="section light pad">
+      <span class="eyebrow">Bukan untuk menakutkan</span>
+      <h2 style="margin-top:12px">Tujuannya supaya kita melihat tua dengan <span style="color:#955918">cara yang berbeza.</span></h2>
+      <p class="lead">Buku ini tidak mengajak pembaca menyerah kepada kelemahan. Sebaliknya, ia mengajak kita menerima hakikat usia dengan tenang, memperbaiki apa yang masih boleh diperbaiki, menjaga apa yang masih boleh dijaga, dan menggunakan sisa hidup untuk mendekat kepada Allah.</p>
+      <div class="divider"></div>
+      <p class="kicker">Daripada takut → kepada faham</p>
+      <p class="kicker">Daripada bertangguh → kepada bertindak</p>
+      <p class="kicker">Daripada “aku dah tua” → kepada “aku masih ada peluang”</p>
+      <p class="kicker">Daripada mengejar dunia → kepada bersedia untuk pulang</p>
+    </section>
+
+    <!-- AUTHOR -->
+    <section class="section soft pad">
+      <span class="eyebrow">Kenali penulis</span>
+      <h2 style="margin-top:12px">Buku ini lahir daripada persoalan yang sangat peribadi.</h2>
+      <p class="lead">Apabila memasuki usia 50-an, Hisham bin Ahmad mula memerhati orang-orang tua di sekelilingnya — dan pada masa yang sama melihat dirinya sendiri. Daripada situ lahir satu persoalan: <b>“Adakah nanti… aku benar-benar bersedia untuk menjadi tua?”</b></p>
+      <div class="note-box" style="margin-top:16px">
+        <p style="margin:0 0 10px;font-weight:900">Mesej Hati Daripada Penulis:-</p>
+        <p style="margin:0">Saya Hj. Sham, Melaka. Saya siap tulis buku ini pada usia 54 tahun. Asalnya, saya kaji untuk persediaan diri saya sendiri setelah tersentak sedar betapa tidak sedianya saya menuju hari tua. Semasa kajian itu, saya juga sedar betapa persediaan itu patut bermula seawal umur 40 tahun. Apapun, tiada istilah terlambat. Kajian ini memfokus prioriti-prioriti atau keutamaan-keutamaan bagi persediaan usia tua dan penyesuaian dalam kehidupan bagi yang sedang mendakap usia tua. Terimalah suatu karya dari hatiku ini.</p>
+      </div>
+      <div class="author-card">
+        <img src="assets/author.webp" alt="Hisham bin Ahmad, penulis Mendakap Usia Tua" loading="lazy" />
+        <div class="author-copy">
+          <h3>Hisham bin Ahmad</h3>
+          <p style="color:#725a41"><b>Peguam sivil & syarie • Penulis • Aktivis dakwah</b></p>
+          <ul class="bio-points">
+            <li>Beramal dalam guaman sivil sejak 1998 dan guaman syarie sejak 2000.</li>
+            <li>Ijazah Sarjana Muda Undang-Undang, UKM.</li>
+            <li>Diploma Syariah Law & Practice, UIAM.</li>
+            <li>Ijazah Sarjana Muda dan Sarjana Pengajian Islam (al-Quran & al-Sunnah), UKM.</li>
+            <li>Aktif dalam penulisan, pendidikan dan dakwah; terlibat dengan Hidayah Centre Foundation dan program Masjid Tour Guide di bawah IOAC.</li>
+            <li>Mempunyai Tauliah Mengajar Agama Islam bagi Negeri Melaka.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="author-card" style="margin-top:18px">
+        <div class="author-copy" style="padding-bottom:8px">
+          <h3 style="margin-bottom:6px">Antara karya lain oleh penulis</h3>
+          <p style="color:#725a41;margin-bottom:0">Selain <i>Mendakap Usia Tua</i>, Hisham Ahmad juga telah menghasilkan beberapa judul lain di bawah Fa Aina Tazhabun Publication.</p>
+        </div>
+        <img src="assets/other_books_showcase.png" alt="Karya-karya lain oleh Hisham Ahmad di bawah Fa Aina Tazhabun Publication" loading="lazy" style="aspect-ratio:auto;object-fit:contain;background:#fffaf0" />
+      </div>
+    </section>
+
+    <!-- SOCIAL PROOF -->
+    <section class="section dark pad">
+      <span class="eyebrow">Pembaca Yang Diberkati</span>
+      <h2 style="margin-top:12px">Dari tangan penulis… <span class="gold">kini sampai ke tangan pembaca.</span></h2>
+      <p class="lead muted">Sebahagian pembaca yang telah memiliki <i>Mendakap Usia Tua</i>.</p>
+      <div class="note-box" style="margin-top:16px;background:rgba(255,244,220,.08);border-color:rgba(231,185,86,.28);color:#f5e9d1">
+        <p style="margin:0 0 10px;font-weight:900;color:#ffe4a0">Dengarkan Ini :</p>
+        <p style="margin:0">Cikgu Hj Wan Omar (70 an), pesara guru,  telah membeli 5 naskah kerana untuk turut diberi kepada anak-anaknya yang dewasa. Kerana apa? Kerana dia telah membaca manuskrip buku ini, dan sedar - penting anak-anak yang dewasa turut memahami, merasai tentang usia tua, tentang bukan apa yang dilihat tetapi apa yang dijiwa dan di fikiran ibubapa mereka, bahkan apakah impian ibubapa untuk mereka.  Bahkan, ada bab-bicara khusus untuk golongan berumur 40 an dan anak-anak muda.  (Rujuk testimoni)</p>
+      </div>
+      <div class="gallery">
+        <figure><img src="assets/buyer1.webp" alt="Pembaca Mendakap Usia Tua" loading="lazy"></figure>
+        <figure><img src="assets/buyer2.webp" alt="Pembaca Mendakap Usia Tua" loading="lazy"></figure>
+        <figure><img src="assets/buyer7.webp" alt="Pembaca Mendakap Usia Tua" loading="lazy"></figure>
+        <figure><img src="assets/buyer3.webp" alt="Pembaca Mendakap Usia Tua" loading="lazy"></figure>
+        <figure><img src="assets/buyer4.webp" alt="Pembaca Mendakap Usia Tua" loading="lazy"></figure>
+        <figure><img src="assets/buyer8.webp" alt="Pembaca Mendakap Usia Tua" loading="lazy"></figure>
+        <figure><img src="assets/buyer5.webp" alt="Pembaca Mendakap Usia Tua" loading="lazy"></figure>
+        <figure><img src="assets/buyer6.webp" alt="Pembaca Mendakap Usia Tua" loading="lazy"></figure>
+      </div>
+      <p class="gallery-note">*Foto ialah dokumentasi pembaca/pembelian. Organisasi atau premis yang kelihatan pada latar foto tidak semestinya merupakan pihak yang mengendors buku ini.</p>
+    </section>
+
+    <!-- OFFER -->
+    <section class="section goldwash pad">
+      <div class="center"><span class="eyebrow" data-campaign-label>PROMOSI MERDEKA</span></div>
+      <h2 class="center" style="margin-top:14px">Dapatkan <span class="gold">Mendakap Usia Tua</span> hari ini.</h2>
+      <div class="bundle">
+        <img src="assets/mut_front.webp" alt="Mendakap Usia Tua" loading="lazy">
+        <img class="gift" src="assets/gift_jcz_front.webp" alt="Hadiah percuma Jom Cegah Zina!" loading="lazy">
+      </div>
+      <div class="offer-card">
+        <p class="center" style="margin-bottom:3px;font-size:.77rem;font-weight:900;letter-spacing:.07em;text-transform:uppercase;color:#815318">Pakej Promosi Semasa</p>
+        <div class="price-row" style="margin-top:10px"><span class="old-price" data-old-price>RM59.90</span><span class="new-price" data-promo-price>RM49.00</span></div>
+        <ul class="offer-list">
+          <li>✓ 1× <b>Mendakap Usia Tua</b></li>
+          <li>✓ 1× <b>Jom Cegah Zina!</b> — PERCUMA</li>
+          <li>✓ Pos <b>PERCUMA</b> Seluruh Malaysia</li>
+          <li>✓ Stok promosi semasa: <b data-stock>100 naskhah</b></li>
+        </ul>
+        <div class="note-box" style="margin:0 0 14px">
+          <p style="margin:0 0 8px;font-weight:900">Buku Hadiah : Jom Cegah Zina (Setakat Stok Ada)</p>
+          <p style="margin:0">Tiada dipasaran. Penting Untuk Dibaca Anak-Anak Muda Agar Mereka Terselamat Dari Perangkap Dosa Keji Khalwat dan Zina</p>
+        </div>
+        <a class="btn btn-buy" href="#checkout">✨ DAPATKAN SEKARANG!</a>
+        <p class="micro" style="color:#765f42">Anda juga boleh memilih buku-buku lain Fa Aina Tazhabun dalam borang pesanan di bawah.</p>
+      </div>
+    </section>
+
+    <!-- OTHER BOOKS -->
+    <section class="section soft pad">
+      <span class="eyebrow">Terbitan lain</span>
+      <h2 style="margin-top:12px">Buku lain oleh penulis yang sama.</h2>
+      <p class="lead">Jika anda berminat, dua judul berikut juga boleh dipilih dan didapatkan melalui <b>borang pesanan yang sama di bawah</b>.</p>
+
+      <article class="book-card">
+        <div class="visual"><img src="assets/syouk.webp" alt="Buku Syouk D'Solat oleh Hisham Ahmad" loading="lazy"></div>
+        <div class="copy">
+          <h3 style="font-size:1.35rem">Syouk D’Solat</h3>
+          <p class="book-meta">Bahasa Melayu • Edisi biasa • Hisham Ahmad • 2024 • 199 halaman</p>
+          <p class="two-line">Merungkai persoalan pelik, bingung dan provokatif tentang solat dengan jawapan yang jelas.<br>Membawa pembaca daripada rasa malas kepada kefahaman, kecintaan dan usaha menuju khusyuk.</p>
+          <ul class="point-list">
+            <li>Lebih 40 persoalan penting tentang solat yang sering mengganggu dan menghantui fikiran, khususnya orang muda.</li>
+            <li>Memberi jawapan yang tuntas dan mudah difahami untuk membina kefahaman tentang besarnya kedudukan solat.</li>
+            <li>Mengubah cara melihat solat daripada “beban kewajipan” kepada ibadah yang dirindui dan disukai.</li>
+            <li>Mendorong disiplin solat awal waktu dan usaha menjaga solat berjemaah di masjid.</li>
+            <li>Mengajak pembaca membina rutin bangun Subuh tepat pada waktunya serta solat dengan tenang dan sabar.</li>
+            <li>Memfokuskan perjalanan menuju rasa “syok” dan khusyuk dalam solat — bukan menunggu tua untuk berubah.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="book-card">
+        <div class="visual"><img src="assets/fitnah.webp" alt="Buku Menyanggah Fitnah Terhadap Rasulullah S.A.W oleh Hisham Ahmad" loading="lazy"></div>
+        <div class="copy">
+          <h3 style="font-size:1.25rem">Menyanggah Fitnah Terhadap Rasulullah S.A.W</h3>
+          <p class="book-meta">Bahasa Melayu • Hisham Ahmad</p>
+          <p class="two-line">Membekalkan pembaca dengan jawapan ilmiah terhadap tuduhan seksual seperti “pedofil” dan “womanizer” terhadap Rasulullah ﷺ.<br>Disusun supaya umat Islam — khususnya anak muda — memahami konteks dan mampu menjawab tuduhan dengan lebih tersusun.</p>
+          <ul class="point-list">
+            <li>Membincangkan dakwaan “pedofilia” berbanding hubungan Rasulullah ﷺ dan Aisyah r.a. lalu membuktikan dakwaan itu palsu dan mengarut</li>
+            <li>Menghuraikan bentuk hubungan suami isteri, profil, watak dan karakter Aisyah r.a.</li>
+            <li>Meneliti konteks sejarah, adat, budaya dan kebiasaan masyarakat sekitar 1,400 tahun dahulu.</li>
+            <li>Mengulas sejarah kehidupan bujang Rasulullah ﷺ, perkahwinan Baginda dan gambaran kehidupan berpoligami.</li>
+            <li>Membincangkan persoalan mengapa Rasulullah ﷺ mempunyai 9 isteri sedangkan Muslim lain dibataskan tidak lebih empat pada satu masa.</li>
+            <li>Menyediakan metodologi pendekatan serta contoh praktikal untuk menangani tuduhan seperti “womanizer” dan dakwaan seksual di media sosial.</li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="other-cta">
+        <p>Mahukan satu, dua atau ketiga-tiga judul? Pilihan buku tersedia dalam borang pesanan yang sama di bawah.</p>
+        <a class="btn btn-buy" href="#checkout">✨ DAPATKAN SEKARANG!</a>
+      </div>
+    </section>
+
+
+    <!-- CHECKOUT -->
+    <section class="section light pad" id="checkout">
+      <div class="center"><span class="eyebrow">Pesanan & Pembayaran</span></div>
+      <h2 class="center" style="margin-top:14px">Pilih buku, kuantiti dan <span style="color:#985b16">bayar terus melalui ToyyibPay.</span></h2>
+      <p class="lead center" style="font-size:.96rem">Jumlah dikira secara automatik. Anda tidak perlu memasukkan amaun pembayaran sendiri.</p>
+
+      <div class="checkout-card">
+        <div class="checkout-products">
+          <div class="checkout-product">
+            <img src="assets/mut_front.webp" alt="Mendakap Usia Tua">
+            <div><h3>Mendakap Usia Tua</h3><div class="unit-price">RM49.00 / naskhah</div></div>
+            <div class="qty" data-product="mut"><button type="button" data-minus aria-label="Kurangkan Mendakap Usia Tua">−</button><input id="qty-mut" type="number" min="0" max="20" step="1" value="1" inputmode="numeric" aria-label="Kuantiti Mendakap Usia Tua"><button type="button" data-plus aria-label="Tambah Mendakap Usia Tua">+</button></div>
+          </div>
+          <div class="checkout-product">
+            <img src="assets/syouk.webp" alt="Syouk D'Solat">
+            <div><h3>Syouk D’Solat</h3><div class="unit-price">RM35.00 / naskhah</div></div>
+            <div class="qty" data-product="syouk"><button type="button" data-minus aria-label="Kurangkan Syouk D Solat">−</button><input id="qty-syouk" type="number" min="0" max="20" step="1" value="0" inputmode="numeric" aria-label="Kuantiti Syouk D Solat"><button type="button" data-plus aria-label="Tambah Syouk D Solat">+</button></div>
+          </div>
+          <div class="checkout-product">
+            <img src="assets/fitnah.webp" alt="Menyanggah Fitnah Terhadap Rasulullah S.A.W">
+            <div><h3>Menyanggah Fitnah Terhadap Rasulullah S.A.W</h3><div class="unit-price">RM30.00 / naskhah</div></div>
+            <div class="qty" data-product="fitnah"><button type="button" data-minus aria-label="Kurangkan Menyanggah Fitnah">−</button><input id="qty-fitnah" type="number" min="0" max="20" step="1" value="0" inputmode="numeric" aria-label="Kuantiti Menyanggah Fitnah"><button type="button" data-plus aria-label="Tambah Menyanggah Fitnah">+</button></div>
+          </div>
+        </div>
+        <div class="gift-note"><b>Hadiah:</b> Jom Cegah Zina! disertakan PERCUMA bersama pesanan Mendakap Usia Tua, setakat stok masih ada.</div>
+        <div class="shipping-free">✓ POS PERCUMA SELURUH MALAYSIA</div>
+        <div class="checkout-total"><div><b>Jumlah pesanan</b><small id="item-count">1 naskhah</small></div><strong id="grand-total">RM49.00</strong></div>
+        <form id="checkout-form">
+          <div class="form-grid">
+            <div class="field"><label for="customer-name">Nama penuh *</label><input id="customer-name" name="name" autocomplete="name" required maxlength="100"></div>
+            <div class="form-row"><div class="field"><label for="customer-phone">No. telefon *</label><input id="customer-phone" name="phone" type="tel" autocomplete="tel" required maxlength="30" placeholder="Contoh: 0123456789"></div><div class="field"><label for="customer-email">Email *</label><input id="customer-email" name="email" type="email" autocomplete="email" required maxlength="120"></div></div>
+            <div class="field"><label for="customer-address">Alamat penghantaran *</label><textarea id="customer-address" name="address" autocomplete="street-address" required maxlength="350"></textarea></div>
+            <div class="form-row"><div class="field"><label for="customer-postcode">Poskod *</label><input id="customer-postcode" name="postcode" inputmode="numeric" autocomplete="postal-code" required maxlength="5" pattern="[0-9]{5}"></div><div class="field"><label for="customer-city">Bandar *</label><input id="customer-city" name="city" autocomplete="address-level2" required maxlength="80"></div></div>
+            <div class="field"><label for="customer-state">Negeri *</label><select id="customer-state" name="state" autocomplete="address-level1" required><option value="">Pilih negeri</option><option>Johor</option><option>Kedah</option><option>Kelantan</option><option>Melaka</option><option>Negeri Sembilan</option><option>Pahang</option><option>Perak</option><option>Perlis</option><option>Pulau Pinang</option><option>Sabah</option><option>Sarawak</option><option>Selangor</option><option>Terengganu</option><option>W.P. Kuala Lumpur</option><option>W.P. Labuan</option><option>W.P. Putrajaya</option></select></div>
+          </div>
+          <button class="btn btn-buy checkout-submit" id="pay-button" type="submit">🔒 TERUSKAN KE PEMBAYARAN</button>
+          <div id="checkout-message" class="checkout-message" role="status" aria-live="polite"></div>
+          <p class="secure-note">Jumlah sebenar disahkan semula di server sebelum bil ToyyibPay dicipta. Maklumat Secret Key tidak disimpan dalam halaman ini.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FINAL CLOSE -->
+    <section class="section dark pad center">
+      <span class="eyebrow">Sebelum “nanti” menjadi terlambat</span>
+      <h2 style="margin-top:14px">Kita tidak boleh memilih sama ada usia akan bertambah. <span class="gold">Tetapi kita boleh memilih bagaimana kita mahu menghadapinya.</span></h2>
+      <p class="lead muted">Baca untuk diri sendiri. Hadiahkan kepada ibu atau ayah. Jadikan ia teman muhasabah — ketika sedih, ketika gembira, dan ketika kita mahu menyusun semula arah hidup.</p>
+      
+      <div class="cta-stack">
+        <a class="btn btn-buy" href="#checkout">✨ DAPATKAN SEKARANG!</a>
+        <a class="btn btn-wa" href="https://wa.me/601110102817" target="_blank" rel="noopener">💬 ADA SOALAN? WHATSAPP KAMI</a>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section light pad">
+      <span class="eyebrow">Soalan lazim</span>
+      <h2 style="margin-top:12px">Sebelum anda membuat keputusan…</h2>
+      <details open><summary>Siapa yang sesuai membaca Mendakap Usia Tua?</summary><p>Sesuai untuk mereka yang mahu membuat persediaan awal tentang usia tua, mereka yang sedang memasuki atau melalui fasa usia tua, serta anak-anak yang mahu memberikan bacaan bermakna kepada ibu atau ayah.</p></details>
+      <details><summary>Berapa harga promosi sekarang?</summary><p>Harga asal RM59.90. Harga semasa ialah <b data-promo-price>RM49.00</b>.</p></details>
+      <details><summary>Ada hadiah percuma?</summary><p>Ya. Pembelian Mendakap Usia Tua dalam promosi semasa disertakan sebuah buku <b>Jom Cegah Zina!</b> secara percuma.</p></details>
+      <details><summary>Bagaimana dengan kos penghantaran?</summary><p>Penghantaran adalah percuma untuk seluruh Malaysia, termasuk Semenanjung, Sabah dan Sarawak.</p></details>
+      <details><summary>Boleh beli Syouk D’Solat dan Menyanggah Fitnah Terhadap Rasulullah S.A.W sekali?</summary><p>Boleh. Ketiga-tiga judul boleh dipilih melalui borang pesanan yang sama di halaman ini.</p></details>
+      <details><summary>Bagaimana saya membuat pesanan atau pertanyaan?</summary><p>Gunakan butang “Dapatkan Sekarang!” untuk pembelian. Gunakan WhatsApp jika anda ada pertanyaan sebelum membuat pesanan.</p></details>
+      <div class="note-box" style="margin-top:16px">Harga, nama kempen dan stok promosi boleh berubah apabila kempen semasa tamat. Maklumat pada borang pesanan di halaman ini menjadi rujukan semasa.</div>
+    </section>
+  </main>
+
+
+  <form name="book-order" data-netlify="true" hidden><input type="hidden" name="order_id"><input type="hidden" name="bill_code"><input type="hidden" name="name"><input type="hidden" name="phone"><input type="hidden" name="email"><input type="hidden" name="address"><input type="hidden" name="postcode"><input type="hidden" name="city"><input type="hidden" name="state"><input type="hidden" name="qty_mut"><input type="hidden" name="qty_syouk"><input type="hidden" name="qty_fitnah"><input type="hidden" name="total"><input type="hidden" name="status"></form>
+  <form name="payment-status" data-netlify="true" hidden><input type="hidden" name="order_id"><input type="hidden" name="bill_code"><input type="hidden" name="refno"><input type="hidden" name="status"><input type="hidden" name="reason"><input type="hidden" name="amount"><input type="hidden" name="transaction_time"></form>
+
+  <footer class="footer">
+    <img src="assets/logo.png" alt="Fa Aina Tazhabun Publication" loading="lazy">
+    <p><strong>FA AINA TAZHABUN PUBLICATION</strong></p>
+    <p>Penulis: Hisham bin Ahmad</p>
+    <p>“Maka ke manakah kamu hendak pergi?” — Al-Quran, At-Takwir 81:26</p>
+  </footer>
+</div>
+
+<nav class="sticky" aria-label="Pautan pesanan dan pertanyaan">
+  <a class="btn btn-buy" href="#checkout">✨ Dapatkan Sekarang!</a>
+  <a class="btn btn-wa" href="https://wa.me/601110102817" target="_blank" rel="noopener">💬 WhatsApp</a>
+</nav>
+
+<script>
+  /* =====================================================
+     KEMASKINI KEMPEN DI SINI SAHAJA UNTUK EVENT AKAN DATANG
+     Contoh: PROMOSI HARI MALAYSIA / RAMADAN / HARI RAYA
+     ===================================================== */
+  const CAMPAIGN = {
+    label: 'Promosi Khas  Sempena Maulidur Rasul & Merdeka -Hingga 31/9/2026 .' ,
+    oldPrice: 'RM59.90',
+    promoPrice: 'RM49.00',
+    stock: '100 naskhah'
+  };
+  document.querySelectorAll('[data-campaign-label]').forEach(el => el.textContent = CAMPAIGN.label);
+  document.querySelectorAll('[data-old-price]').forEach(el => el.textContent = CAMPAIGN.oldPrice);
+  document.querySelectorAll('[data-promo-price]').forEach(el => el.textContent = CAMPAIGN.promoPrice);
+  document.querySelectorAll('[data-stock]').forEach(el => el.textContent = CAMPAIGN.stock);
+</script>
+
+<script>
+(() => {
+  const PRICES={mut:49,syouk:35,fitnah:30},ids={mut:'qty-mut',syouk:'qty-syouk',fitnah:'qty-fitnah'};
+  const totalEl=document.getElementById('grand-total'),countEl=document.getElementById('item-count'),form=document.getElementById('checkout-form'),payButton=document.getElementById('pay-button'),message=document.getElementById('checkout-message');
+  const clampQty=v=>Math.max(0,Math.min(20,Math.floor(Number(v)||0)));
+  const quantities=()=>Object.fromEntries(Object.entries(ids).map(([k,id])=>[k,clampQty(document.getElementById(id).value)]));
+  function refreshTotal(){const q=quantities();Object.entries(ids).forEach(([k,id])=>document.getElementById(id).value=q[k]);const total=q.mut*PRICES.mut+q.syouk*PRICES.syouk+q.fitnah*PRICES.fitnah,count=q.mut+q.syouk+q.fitnah;totalEl.textContent=`RM${total.toFixed(2)}`;countEl.textContent=`${count} naskhah`;return{q,total,count};}
+  document.querySelectorAll('.qty').forEach(box=>{const input=box.querySelector('input');box.querySelector('[data-minus]').addEventListener('click',()=>{input.value=Math.max(0,clampQty(input.value)-1);refreshTotal()});box.querySelector('[data-plus]').addEventListener('click',()=>{input.value=Math.min(20,clampQty(input.value)+1);refreshTotal()});input.addEventListener('input',refreshTotal);input.addEventListener('change',refreshTotal)});
+  async function recordOrder(fields){const body=new URLSearchParams({'form-name':'book-order',...fields});const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body.toString()});if(!r.ok)throw new Error('Order record failed');}
+  form.addEventListener('submit',async e=>{e.preventDefault();message.className='checkout-message';message.textContent='';const{q,total,count}=refreshTotal();if(count<1){message.className='checkout-message error';message.textContent='Sila pilih sekurang-kurangnya satu buku.';return}if(!form.reportValidity())return;
+    const customer={name:document.getElementById('customer-name').value.trim(),phone:document.getElementById('customer-phone').value.trim(),email:document.getElementById('customer-email').value.trim(),address:document.getElementById('customer-address').value.trim(),postcode:document.getElementById('customer-postcode').value.trim(),city:document.getElementById('customer-city').value.trim(),state:document.getElementById('customer-state').value};
+    payButton.disabled=true;payButton.textContent='Menyediakan pembayaran…';message.className='checkout-message info';message.textContent='Sila tunggu. Bil ToyyibPay sedang disediakan.';
+    try{const r=await fetch('/.netlify/functions/create-bill',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({quantities:q,customer})});const data=await r.json();if(!r.ok||!data.paymentUrl)throw new Error(data.error||'Tidak dapat mencipta bil pembayaran.');
+      try{await recordOrder({order_id:data.orderId,bill_code:data.billCode,name:customer.name,phone:customer.phone,email:customer.email,address:customer.address,postcode:customer.postcode,city:customer.city,state:customer.state,qty_mut:String(q.mut),qty_syouk:String(q.syouk),qty_fitnah:String(q.fitnah),total:total.toFixed(2),status:'Payment initiated'})}catch(err){console.warn('Could not record Netlify form submission',err)}
+      window.location.assign(data.paymentUrl);
+    }catch(err){message.className='checkout-message error';message.textContent=err.message||'Pembayaran tidak dapat dimulakan. Sila cuba lagi atau hubungi kami melalui WhatsApp.';payButton.disabled=false;payButton.textContent='🔒 TERUSKAN KE PEMBAYARAN';}
+  });refreshTotal();
+})();
+</script>
+
+</body>
+</html>
